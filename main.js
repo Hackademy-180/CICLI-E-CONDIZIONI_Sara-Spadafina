@@ -83,6 +83,7 @@ for( let i=0; i<=10; i++ ){
 // se inserisce 3, seleziona birra e quindi stampare in console: “E’ stata selezionata birra”
 // se inserisce qualcosa di diverso, il programma dovra’ riproporre automaticamente la domanda di partenza
 
+// METODO 1 ES.4
 let scelta = prompt("inserire prodotto: 1. acqua, 2. coca cola, 3. birra");
 
 switch( scelta ){
@@ -110,5 +111,20 @@ switch( scelta ){
             }
 }
 
+// METODO 2 ES.4
+
+do{
+    scelta = Number( prompt("inserire prodotto: 1. acqua, 2. coca cola, 3. birra"));
+
+}while(scelta != 1 && scelta != 2 && scelta != 3){
+    
+    if( scelta == 1){
+        console.log("E’ stata selezionata l’acqua");
+    }else if( scelta == 2){
+        console.log("E’ stata selezionata coca cola");
+    }else if( scelta == 3){
+        console.log("E’ stata selezionata birra");
+    }
+}
 
 
