@@ -108,7 +108,6 @@ switch( scelta ){
                     console.log("E’ stata selezionata birra");
                     break;
             }
-
 }
 
 
